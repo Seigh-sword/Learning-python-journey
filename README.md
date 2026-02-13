@@ -6,7 +6,7 @@ Hello! I will showcase my training from a vibe coder to, a python dev read all o
 ### Day 1
 - I started with **[codecademy](https://www.codecademy.com/learn)**
 - started with the python3 basics
-- learned things abou python.
+- learned things about python.
 - ran my first code
   ***
   ```python
