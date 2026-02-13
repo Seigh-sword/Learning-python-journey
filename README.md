@@ -16,7 +16,7 @@ Hello! I will showcase my training from a vibe coder to, a python dev read all o
 ***
 
 - Learning about comments.
-- 
+  
 ***
 
   ```py
